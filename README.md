@@ -90,7 +90,7 @@ AI要約付きRSSダイジェストBot
 
 ## 📝 Writing / Contact
 
-医療×AI の設計と判断を Zenn に、医療機関での AI 導入の話を note に書いています。更新は X でお知らせします。
+医療AX の設計と判断を Zenn に、医療機関での AI 導入の話を note に書いています。更新は X でお知らせします。
 
 [![Zenn](https://img.shields.io/badge/Zenn-3EA8FF?style=flat-square&logo=zenn&logoColor=white)](https://zenn.dev/sho_ce_engineer)
 [![note](https://img.shields.io/badge/note-41C9B4?style=flat-square&logo=note&logoColor=white)](https://note.com/sho_ce_engineer)
